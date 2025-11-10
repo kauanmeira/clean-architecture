@@ -3,8 +3,8 @@ spring:
     name: "clean-arch"
   datasource:
     url: jdbc:postgresql://localhost:5432/cleanarch
-    username: "attornatus"
-    password: "S@intBier"
+    username: ${USER}
+    password: ${PASSWORD}
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
